@@ -7,6 +7,8 @@ import java.io.FileWriter;
 import java.io.IOException;
 import java.io.InputStreamReader;
 import java.util.List;
+import org.example.lexico.AnalizadorLexico;
+import org.example.lexico.Token;
 
 public class Main {
     public static void main(String[] args) {

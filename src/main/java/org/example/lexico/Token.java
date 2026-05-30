@@ -1,4 +1,4 @@
-package org.example;
+package org.example.lexico;
 
 public class Token {
     private String lexema;

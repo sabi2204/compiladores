@@ -1,4 +1,4 @@
-package org.example;
+package org.example.lexico;
 
 import java.util.*;
 import java.util.regex.*;
