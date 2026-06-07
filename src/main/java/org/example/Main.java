@@ -9,7 +9,7 @@ import java.util.ArrayList;
 import java.util.List;
 import org.example.lexico.AnalizadorLexico;
 import org.example.lexico.Token;
-import org.example.sintactico.AnalizadorSintactico;
+import org.example.semantico.Traductor;
 
 public class Main {
     public static void main(String[] args) {
@@ -62,7 +62,14 @@ public class Main {
         }
 
         todosLosTokens.add(new Token("EOF", "EOF"));
-        AnalizadorSintactico analizadorSintactico = new AnalizadorSintactico(todosLosTokens);
-        analizadorSintactico.analizar();
+        Traductor traductor = new Traductor(todosLosTokens);
+        String xml = traductor.traducir();
+
+        try (BufferedWriter bwXml = new BufferedWriter(
+                new FileWriter(basePath + "/src/main/resources/output.xml"))) {
+            bwXml.write(xml);
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
     }
 }
