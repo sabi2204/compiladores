@@ -1,4 +1,4 @@
-package org.example.semantico;
+package org.example.traductor;
 
 import org.example.lexico.Token;
 import java.util.List;
